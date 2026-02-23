@@ -1,0 +1,21 @@
+Date,Subject,Time_of_Day,Duration,Focus,Difficulty,Method
+2026-01-25,Maths,Noon (11-1pm),45,4,Medium,Practice
+2026-01-25,German,Evening (5-7pm),30,5,Easy,Writing notes
+2026-01-26,ML,Early Morning (4-7am),35,3,Hard,Watching lecture
+2026-01-26,Java,Morning (8-10am),30,3,Medium,Coding
+2026-01-26,German,Evening (5-7pm),60,5,Hard,Reading
+2026-01-27,Revision,Morning (8-10am),20,4,Easy,Revision
+2026-01-27,German,Noon (11-1pm),40,4,Medium,Practice
+2026-01-27,Maths,Evening (5-7pm),15,5,Hard,Practice
+2026-01-28,Python,Morning (8-10am),90,5,Hard,Coding
+2026-01-28,Python,Evening (5-7pm),20,2,Hard,Revision
+2026-01-29,German,Early Morning (4-7am),30,3,Easy,Reading
+2026-01-29,ML,Morning (8-10am),25,3,Medium,Coding
+2026-01-29,Java,Noon (11-1pm),60,4,Hard,Practice
+2026-02-02,Python,Evening (5-7pm),40,5,Hard,Writing notes
+2026-02-07,Python,Noon (11-1pm),30,1,Medium,Reading
+2026-02-08,Maths,Noon (11-1pm),25,2,Easy,Watching lecture
+2026-02-10,ML,Late Night (11-1am),90,5,Hard,Practice
+2026-02-10,German,Early Morning (4-7am),60,5,Hard,Practice
+2026-02-12,Maths,Night (8-10pm),55,1,Easy,Watching lecture
+2026-02-12,Revision,Night (8-10pm),60,5,Hard,Revision
